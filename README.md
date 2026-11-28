@@ -41,3 +41,7 @@ A challenge win still only marks the challenge as completed. The game doesn't re
 - `game.lua`: challenge `rules.modifiers` values get that change added back.
 
 If something doesn't work, check `Mods/lovely/log` for a patch that failed to apply.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Fork it, fix it, put it in your modpack.
